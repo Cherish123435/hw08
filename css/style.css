@@ -1,0 +1,8 @@
+*{margin: 0;padding:0;box-sizing: border-box;}
+.container{width: 90%;max-width: 1000px;margin: 30px auto;}
+h1{text-align: center;margin-bottom:30px;color:#222;}
+.upload-box, .chat-box{border:1px solid #ddd;padding:20px;margin-bottom:20px;border-radius:8px;}
+#imgShow img{max-width:400px;margin-top:10px;}
+#userInput{width:70%;padding:10px;font-size:16px;}
+button{padding:10px 20px;background:#007bff;color:white;border:none;border-radius:4px;cursor:pointer;margin-left:10px;}
+#replyBox{margin-top:15px;padding:10px;background:#f8f9fa;min-height:60px;}

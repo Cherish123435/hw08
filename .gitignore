@@ -1,0 +1,8 @@
+venv/
+.env
+vector_db/
+static/upload/*
+__pycache__/
+*.pyc
+model/*.pt
+.DS_Store

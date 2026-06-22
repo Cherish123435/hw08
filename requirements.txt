@@ -1,0 +1,7 @@
+flask==2.3.3
+ultralytics==8.0.200
+pillow
+requests
+python-dotenv
+torch
+torchvision
